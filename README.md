@@ -1,2 +1,2 @@
 # Aureus
-HTTP server framework for ATS. WIP!
+HTTP server framework for ATS2. WIP!
